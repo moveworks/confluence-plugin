@@ -5,11 +5,12 @@ The moveworks_search plugin for Confluence Server or Data Center editions provid
 ## Installation
 
 Releases are hosted on [GitHub](https://github.com/moveworks/confluence-plugin/releases). To install:
-1. Go to `Manage apps` in Confluence's administration settings.
-1. Click `Upload app`
-1. Enter the URL to the `JAR` file from the release page.
+1. Download the latest JAR from Releases
+2. Go to `Manage apps` in Confluence's administration settings.
+3. Click `Upload app`
+4. Upload the downloaded JAR.
+5. Verify `moveworks_search` is installed/enabled
 
 ## Implementation
 
 There is 1 API endpoint - /rest/api/{version}/space/{SPACE_ID}/permission
-
